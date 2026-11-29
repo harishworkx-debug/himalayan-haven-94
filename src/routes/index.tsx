@@ -847,8 +847,8 @@ function HomeStayPage() {
 }
 
 type DateFieldProps = {
-  disabledBefore?: Date;
-  error?: string;
+  disabledBefore: Date | undefined;
+  error: string | undefined;
   id: string;
   label: string;
   onChange: (value: string) => void;
